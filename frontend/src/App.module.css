@@ -1,0 +1,83 @@
+ * {
+margin:0;
+padding: 0;
+box-sizing: 0;
+}
+
+.btn button:hover{
+  scale: 1.1;
+}
+.form button{
+   background-color: rgb(99, 116, 99);
+  color: white;
+  margin:10px;
+
+}
+
+.form button:hover{
+  scale: 1.1;
+}
+
+.ul li{
+  display: flex;
+  margin:10px;
+}
+ 
+.btn button {
+  background-color: rgb(99, 116, 99);
+  color: white;
+  margin:10px;
+  
+}
+ .container{
+  text-align: center;
+
+} 
+
+
+.ul{
+  list-style: none;
+  padding:5px;
+}
+
+.appContainer .form input {
+  margin:5px;
+  padding:8px;
+ 
+
+}
+
+.container .appContainer{
+  flex-wrap: wrap;
+  margin:4rem 4rem;
+}
+
+img{
+  max-width: 300px;
+  width: 100%;
+}
+
+.error{
+  color: red;
+  
+}
+
+
+
+@media screen and (max-width:900px){
+
+.ul .item {
+  flex-wrap: wrap;
+}
+}
+
+
+
+
+
+
+
+
+
+
+
